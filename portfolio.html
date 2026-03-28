@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Misba Quadri Makeup Artist</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+<div class="page-loader"><span class="loader-text">PORTFOLIO</span></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Misba Quadri<span>Makeup Artist</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="portfolio.html" class="active">Portfolio</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- Portfolio Hero -->
+<div class="portfolio-hero">
+  <div>
+    <span class="section-label">My Work</span>
+    <h1 class="section-title">Portfolio <em>Gallery</em></h1>
+  </div>
+</div>
+
+<!-- Gallery Section -->
+<section style="background:var(--cream);">
+  <!-- Filter Buttons -->
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" data-filter="all">All Work</button>
+    <button class="filter-btn" data-filter="bridal">Bridal</button>
+    <button class="filter-btn" data-filter="party">Party Glam</button>
+    <button class="filter-btn" data-filter="hd">HD & Airbrush</button>
+    <button class="filter-btn" data-filter="editorial">Editorial</button>
+    <button class="filter-btn" data-filter="natural">Natural</button>
+  </div>
+
+  <!-- Masonry Gallery Grid -->
+  <div class="gallery-grid masonry">
+
+    <div class="gallery-item" data-category="bridal">
+      <img src="images/gallery-bridal-1.jpg" alt="Bridal Makeup Look 1" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Classic Bridal</div>
+          <div class="gallery-overlay-cat">Bridal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="party">
+      <img src="images/gallery-party-1.jpg" alt="Party Makeup Look 1" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Smoky Evening</div>
+          <div class="gallery-overlay-cat">Party Glam</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="hd">
+      <img src="images/gallery-hd-1.jpg" alt="HD Makeup" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">HD Flawless</div>
+          <div class="gallery-overlay-cat">HD & Airbrush</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="bridal">
+      <img src="images/gallery-bridal-2.jpg" alt="Bridal Makeup Look 2" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Dewy Bridal</div>
+          <div class="gallery-overlay-cat">Bridal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="editorial">
+      <img src="images/gallery-editorial-1.jpg" alt="Editorial Makeup" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Editorial Drama</div>
+          <div class="gallery-overlay-cat">Editorial</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="natural">
+      <img src="images/gallery-natural-1.jpg" alt="Natural Makeup" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Soft & Natural</div>
+          <div class="gallery-overlay-cat">Natural</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="party">
+      <img src="images/gallery-party-2.jpg" alt="Party Makeup Look 2" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Bold Red</div>
+          <div class="gallery-overlay-cat">Party Glam</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="hd">
+      <img src="images/gallery-hd-2.jpg" alt="Airbrush Makeup" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Airbrush Perfection</div>
+          <div class="gallery-overlay-cat">HD & Airbrush</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="bridal">
+      <img src="images/gallery-bridal-3.jpg" alt="Bridal Makeup Look 3" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Regal Bride</div>
+          <div class="gallery-overlay-cat">Bridal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="editorial">
+      <img src="images/gallery-editorial-2.jpg" alt="Editorial Makeup 2" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Avant Garde</div>
+          <div class="gallery-overlay-cat">Editorial</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="natural">
+      <img src="images/gallery-natural-2.jpg" alt="Natural Look 2" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Everyday Glow</div>
+          <div class="gallery-overlay-cat">Natural</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-category="party">
+      <img src="images/gallery-party-3.jpg" alt="Party Look 3" loading="lazy" />
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <div class="gallery-overlay-title">Festive Shimmer</div>
+          <div class="gallery-overlay-cat">Party Glam</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <span class="lightbox-close">✕</span>
+    <img class="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption"></div>
+  </div>
+  <button class="lightbox-prev">‹</button>
+  <button class="lightbox-next">›</button>
+</div>
+
+<!-- CTA -->
+<section style="background:var(--charcoal);text-align:center;padding:clamp(3rem,6vw,5rem) 2rem;">
+  <span class="section-label" style="color:var(--rose-light);">Love What You See?</span>
+  <h2 style="font-family:var(--font-display);font-size:clamp(2rem,5vw,3rem);font-weight:300;color:var(--cream);margin-bottom:2rem;">Book Your <em style="font-style:italic;color:var(--rose-light);">Appointment</em> Today</h2>
+  <a href="contact.html" class="btn btn-rose">Book Now
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Misba Quadri</div>
+      <div class="footer-brand-tag">✦ Professional Makeup Artist ✦</div>
+      <p class="footer-brand-text">Transforming beauty, one face at a time. Based in Hyderabad, available for destination bookings across India.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:9390551400">📞 9390551400</a></li>
+        <li><a href="mailto:smjuquadri@gmail.com">✉ smjuquadri@gmail.com</a></li>
+        <li style="color:var(--warm-gray);font-size:0.875rem;">📍 Hyderabad, Telangana</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Misba Quadri. All rights reserved.</span>
+    <span>Designed with <span style="color:var(--rose);">♥</span></span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Misba Quadri — Makeup Artist | Hyderabad</title>
+  <meta name="description" content="Professional makeup artist with 10+ years of experience in bridal, party, HD, and airbrush makeup. Based in Hyderabad." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- Loader -->
+<div class="page-loader" id="pageLoader">
+  <span class="loader-text">MISBA</span>
+</div>
+<script>
+  // Hide loader after 900ms — inline so it runs immediately,
+  // independent of script.js, fonts, or missing images.
+  setTimeout(function() {
+    var loader = document.getElementById('pageLoader');
+    if (loader) loader.classList.add('hidden');
+  }, 900);
+</script>
+
+<!-- Navigation -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    Misba Quadri
+    <span>Makeup Artist</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-left">
+    <span class="hero-eyebrow">✦ Hyderabad's Premier Makeup Artist</span>
+    <h1 class="hero-title">
+      Art on Skin,
+      <em>Beauty Defined</em>
+    </h1>
+    <p class="hero-sub">Transforming faces, creating confidence — for brides, events, and every beautiful occasion.</p>
+    <div class="hero-cta">
+      <a href="portfolio.html" class="btn btn-rose">
+        View Portfolio
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="contact.html" class="btn" style="color:var(--cream);border-color:rgba(255,255,255,0.4);">Book Now</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num" data-count="10" data-suffix="+">10+</div>
+        <div class="hero-stat-label">Years Experience</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-count="500" data-suffix="+">500+</div>
+        <div class="hero-stat-label">Happy Brides</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-count="50" data-suffix="+">50+</div>
+        <div class="hero-stat-label">Events Covered</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <!-- Use a portrait/bridal photo here -->
+    <img class="hero-img-main" src="images/hero-main.jpg" alt="Misba Quadri Makeup Artist" loading="eager" />
+    <div class="hero-badge">
+      <div class="hero-badge-text">Since 2015</div>
+      <div class="hero-badge-sub">Professional Artist</div>
+    </div>
+    <div class="hero-floating-tag">HD & Airbrush Specialist</div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Bridal Makeup</span>
+    <span>Party Glam</span>
+    <span>HD Makeup</span>
+    <span>Airbrush</span>
+    <span>Photoshoots</span>
+    <span>Ramp & Editorial</span>
+    <span>Bridal Makeup</span>
+    <span>Party Glam</span>
+    <span>HD Makeup</span>
+    <span>Airbrush</span>
+    <span>Photoshoots</span>
+    <span>Ramp & Editorial</span>
+  </div>
+</div>
+
+<!-- Featured Work -->
+<section class="featured">
+  <div class="featured-item">
+    <img src="images/featured-1.jpg" alt="Bridal Makeup by Misba" loading="lazy" />
+    <div class="featured-caption"><p>Bridal Elegance</p></div>
+  </div>
+  <div class="featured-item">
+    <img src="images/featured-2.jpg" alt="Party Makeup by Misba" loading="lazy" />
+    <div class="featured-caption"><p>Evening Glam</p></div>
+  </div>
+  <div class="featured-item">
+    <img src="images/featured-3.jpg" alt="HD Makeup by Misba" loading="lazy" />
+    <div class="featured-caption"><p>HD Perfection</p></div>
+  </div>
+</section>
+
+<!-- Intro / About Teaser -->
+<section style="background:var(--cream);">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;" class="about-grid">
+    <div class="reveal-left">
+      <span class="section-label">About the Artist</span>
+      <h2 class="section-title">Where <em>Passion</em> Meets Precision</h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="color:var(--warm-gray);font-size:1.05rem;line-height:1.9;margin-bottom:1.5rem;">
+        With over a decade of experience, Misba Quadri has mastered the art of enhancing natural beauty. Her expertise spans HD, Airbrush, and Waterproof techniques, using premium brands like MAC, HUDA Beauty, Kryolan, and PAC.
+      </p>
+      <p style="color:var(--warm-gray);font-size:1.05rem;line-height:1.9;margin-bottom:2.5rem;">
+        From intimate weddings to high-fashion ramp shows, Misba brings each client's vision to life with meticulous attention to skin type, undertones, and personal style.
+      </p>
+      <a href="about.html" class="btn btn-outline">
+        Read My Story
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="reveal-right" style="position:relative;">
+      <img src="images/about-teaser.jpg" alt="Misba at work" style="aspect-ratio:3/4;object-fit:cover;background:#f0e8e5;min-height:200px;" loading="lazy" />
+      <div style="position:absolute;top:-1.5rem;right:-1.5rem;background:var(--rose);padding:2rem;text-align:center;">
+        <div style="font-family:var(--font-display);font-size:2.5rem;font-weight:300;color:var(--white);line-height:1;">10+</div>
+        <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.8);">Years of Art</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Teaser -->
+<section style="background:var(--rose-pale);">
+  <div style="text-align:center;max-width:600px;margin:0 auto 4rem;" class="reveal">
+    <span class="section-label">What I Offer</span>
+    <h2 class="section-title">Signature <em>Services</em></h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;">
+    <div class="highlight-item reveal" style="text-align:center;padding:2.5rem 1.5rem;">
+      <div style="font-size:2.5rem;margin-bottom:1rem;">💍</div>
+      <div style="font-family:var(--font-display);font-size:1.4rem;margin-bottom:0.5rem;color:var(--charcoal);">Bridal</div>
+      <div style="font-size:0.85rem;color:var(--warm-gray);">Complete bridal transformation for your special day</div>
+    </div>
+    <div class="highlight-item reveal" style="text-align:center;padding:2.5rem 1.5rem;">
+      <div style="font-size:2.5rem;margin-bottom:1rem;">✨</div>
+      <div style="font-family:var(--font-display);font-size:1.4rem;margin-bottom:0.5rem;color:var(--charcoal);">Party</div>
+      <div style="font-size:0.85rem;color:var(--warm-gray);">Glamorous looks for every celebration</div>
+    </div>
+    <div class="highlight-item reveal" style="text-align:center;padding:2.5rem 1.5rem;">
+      <div style="font-size:2.5rem;margin-bottom:1rem;">📸</div>
+      <div style="font-family:var(--font-display);font-size:1.4rem;margin-bottom:0.5rem;color:var(--charcoal);">Photoshoots</div>
+      <div style="font-size:0.85rem;color:var(--warm-gray);">HD & airbrush for flawless camera-ready looks</div>
+    </div>
+    <div class="highlight-item reveal" style="text-align:center;padding:2.5rem 1.5rem;">
+      <div style="font-size:2.5rem;margin-bottom:1rem;">🎭</div>
+      <div style="font-family:var(--font-display);font-size:1.4rem;margin-bottom:0.5rem;color:var(--charcoal);">Editorial</div>
+      <div style="font-size:0.85rem;color:var(--warm-gray);">Creative looks for ramp walks and editorial shoots</div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:3rem;" class="reveal">
+    <a href="services.html" class="btn btn-rose">Explore All Services
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- Testimonials / Reviews -->
+<section class="testimonial-section">
+  <span class="section-label" style="display:block;text-align:center;">Client Love</span>
+  <div class="ornament"><span>♥</span></div>
+
+  <!-- Featured rotating quote (unchanged behaviour) -->
+  <p class="testimonial-quote" style="transition:opacity 0.3s;">
+    "Misba transformed me into the most beautiful version of myself on my wedding day. Every guest couldn't stop complimenting my look!"
+  </p>
+  <div class="testimonial-author">— Priya S., Bridal Client</div>
+  <div class="testimonial-dots">
+    <button class="active"></button>
+    <button></button>
+    <button></button>
+    <button></button>
+  </div>
+
+  <!-- ── Client Review Cards ── -->
+  <div class="reviews-wrap">
+    <h3 class="reviews-heading">What Our Clients Say</h3>
+    <!-- Cards injected by JS -->
+    <div class="reviews-grid" id="reviewsGrid"></div>
+  </div>
+
+  <!-- ── Submit a Review ── -->
+  <div class="review-form-wrap">
+    <div class="review-form-inner">
+      <div class="review-form-header">
+        <span class="section-label" style="margin-bottom:0.4rem;">Share Your Experience</span>
+        <h3 style="font-family:var(--font-display);font-size:1.9rem;font-weight:300;color:var(--charcoal);">Leave a <em>Review</em></h3>
+      </div>
+
+      <form id="reviewForm" novalidate>
+        <div class="rf-group">
+          <label for="rf-name">Your Name *</label>
+          <input type="text" id="rf-name" placeholder="e.g. Nadia K." autocomplete="off" />
+          <span class="rf-error" id="err-name">Please enter your name.</span>
+        </div>
+
+        <div class="rf-group">
+          <label>Your Rating *</label>
+          <div class="star-picker" id="starPicker" role="group" aria-label="Star rating">
+            <button type="button" data-val="1" aria-label="1 star">★</button>
+            <button type="button" data-val="2" aria-label="2 stars">★</button>
+            <button type="button" data-val="3" aria-label="3 stars">★</button>
+            <button type="button" data-val="4" aria-label="4 stars">★</button>
+            <button type="button" data-val="5" aria-label="5 stars">★</button>
+          </div>
+          <span class="rf-error" id="err-rating">Please select a rating.</span>
+        </div>
+
+        <div class="rf-group">
+          <label for="rf-text">Your Review *</label>
+          <textarea id="rf-text" rows="3" placeholder="Tell us about your experience…"></textarea>
+          <span class="rf-error" id="err-text">Please write a short review.</span>
+        </div>
+
+        <button type="submit" class="btn btn-rose rf-submit">
+          Post Review
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section style="background:var(--charcoal);text-align:center;padding:clamp(3rem,6vw,5rem) 2rem;">
+  <span class="section-label" style="color:var(--rose-light);">Ready to Glow?</span>
+  <h2 style="font-family:var(--font-display);font-size:clamp(2rem,5vw,3.5rem);font-weight:300;color:var(--cream);margin-bottom:1rem;">Let's Create Something <em style="font-style:italic;color:var(--rose-light);">Beautiful</em></h2>
+  <p style="color:var(--warm-gray);margin-bottom:2.5rem;max-width:420px;margin-left:auto;margin-right:auto;">Book a consultation and let Misba bring your dream look to life.</p>
+  <a href="contact.html" class="btn btn-rose">Book a Consultation
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Misba Quadri</div>
+      <div class="footer-brand-tag">✦ Professional Makeup Artist ✦</div>
+      <p class="footer-brand-text">Transforming beauty, one face at a time. Based in Hyderabad, available for destination bookings across India.</p>
+      <div class="footer-social">
+        <a href="#" title="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" title="Facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" title="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+        </a>
+        <a href="#" title="YouTube" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact & Booking</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:9390551400">📞 9390551400</a></li>
+        <li><a href="mailto:smjuquadri@gmail.com">✉ smjuquadri@gmail.com</a></li>
+        <li style="color:var(--warm-gray);font-size:0.875rem;">📍 Hyderabad, Telangana</li>
+        <li style="color:var(--warm-gray);font-size:0.875rem;">🕐 Mon–Sun: 8 AM – 8 PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Misba Quadri. All rights reserved.</span>
+    <span>Designed with <span style="color:var(--rose);">♥</span> for <a href="#">Misba Quadri</a></span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
