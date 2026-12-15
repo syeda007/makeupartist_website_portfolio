@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://misbaquadrimakeupartist.netlify.app/sitemap.xml
+Sitemap: https://misbamakeupartist-website.netlify.app/sitemap.xml

@@ -43,7 +43,7 @@ locally). Opened straight from disk it shows the normal photo grid instead.
 
 ## Things to update
 
-- **Website address:** the site currently uses `https://misbaquadrimakeupartist.netlify.app/`
+- **Website address:** the site currently uses `https://misbamakeupartist-website.netlify.app/`
   in the `<head>` of every page, in `sitemap.xml` and in `robots.txt`. If you move to your own domain, search and replace it.
 - **Photo of Misba:** `about.html` uses a client photo in the header. Replace it with a photo of Misba.
 - **Prices** are in `index.html` and `services.html`.
