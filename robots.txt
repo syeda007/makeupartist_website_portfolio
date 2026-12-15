@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://syeda007.github.io/makeupartist_website_portfolio/sitemap.xml
+Sitemap: https://misbaquadrimakeupartist.netlify.app/sitemap.xml
